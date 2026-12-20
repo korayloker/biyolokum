@@ -1,0 +1,43 @@
+title: "Wherever you go, there you are."
+description: "Düygü'nün, namıdiğer Biyolokum'un blogu."
+url: "https://biyolokum.com"
+lang: tr
+
+# posts keep their WordPress addresses: /2013/09/okyanus-suyu-damlasinda-harikalar-dunyasi/
+permalink: /:year/:month/:title/
+timezone: UTC
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  # a line break inside a paragraph is a line break on the page
+  hard_wrap: true
+  # print quotes, dashes and dots as they were typed, not "typographically"
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols:
+    hellip: "..."
+    mdash: "---"
+    ndash: "--"
+    laquo: "<<"
+    raquo: ">>"
+    laquo_space: "<< "
+    raquo_space: " >>"
+
+plugins:
+  - jekyll-redirect-from
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+# for dates on the page: 29 Eylül 2013
+aylar: [Ocak, Şubat, Mart, Nisan, Mayıs, Haziran, Temmuz, Ağustos, Eylül, Ekim, Kasım, Aralık]
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

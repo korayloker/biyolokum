@@ -1,0 +1,23 @@
+---
+title: Yurtdışında staj olanakları için nasıl bir yaklaşım izlemelisiniz?
+date: 2017-03-29 16:26:00
+categories: [akademik-kariyer, sikca-sorulan-sorular]
+---
+
+Yurtdışında staj yapmak isteyen ama gönderdiği e-postalara hiç olumlu cevap alamadığını belirten bir öğrenciye verdiğim cevabı, yine başkalarına da faydası olabilir diye paylaşmak istedim. Kapsamlı bir yazı değil. Bu staj işinin bir sürü yolu yordamı olabilir. Ama bunlar benim ilk anda aklıma gelen ve hızlıca yazıverdiğim şeyler oldu.
+
+Bir de bu arkadaşa verdiğim cevapta yazmanın bir anlamı yoktu ama, yurtdışında staj yapmayı çok istiyorsanız, bu işi araştırmaya, okuyup düşünmeye, varsa burs olanaklarına bakmaya çok daha önceden (sonbahar döneminden) başlamanızı tavsiye ediyorum. Özellikle eğer sınavla vesaire öğrenci kabul eden staj programları varsa, bunların başvuruları eminim ki bahar döneminden önce yapılıyor olmalı. Eğer tek tek hocalarla bağlantıya geçme yöntemini izleyecekseniz (bakınız aşağıda bahsediyorum) o zaman da makale okumak vs için vakte ihtiyacınız olacak. Yani özetle bahara bırakmayın. En az 8-9 ay önceden başlayın aramaya derim. (“*Ama onca kalkülüs, analitik kimya, moleküler biyoloji sınavının arasında buna nasıl zaman bulucaz hocam ya?*” Biliyorum zor. Ama yurtdışında staj çok istediğiniz birşeyse ona göre kolları erken sıvayıp bu ekstra adımları atmak durumundasınız. Bir de [şu yazıyı okumadıysanız](/2015/10/kucuklerime-oneriler/) bir okuyun.)
+
+Gelelim bahsettiğim arkadaşa verdiğim cevaba:
+
+Sevgili Fındık,
+
+Öncelikle benim ne yazık ki şu anda stajyer öğrenci alma imkanım yok. Zannediyorum ABD’ye gelebilmek için genelde kendi uçak paranı vesaire vermeyi göze almak gerekiyor. Eğer şansın yaver gider de kabul edecek bir lab bulabilirsen o zaman genelde aylık ufak bir maaş verirler (ama onun da hemen yatması mümkün olmuyor, yani yanında sana bir ay yetecek kadar parayı da götürmen gerekiyor). Özetle maddi olarak karşılayabileceğin bir şey olup olmadığına karar verebilmen açısından veriyorum bu bilgileri. Vize masrafları + yol parası + ilk ay için gerekecek para + sağlık sigortası vs vs. ABD için bunları karşılayamayacaksan vaktini boşa harcamamış, Avrupa’daki olanaklara odaklanmış olursun.
+
+İkincisi artık “hoca” kafasına ermiş bir insan olarak, yazdıklarını okuduğumda “Eğer stajyer alabilecek imkanım olsaydı, yani alıcı gözle bakabilseydim, bir öğrenci bana yazdığında ne görmeyi isterdim?” diye düşündüm. Bana kalırsa “ne iş olsa yaparım hocam” yaklaşımı iyi değil. Öncelikle staj için hocalarla doğrudan bağlantıya geçmek, üniversitelerin ofislerine vesaire mail atmaktan daha mantıklı. Ama bir hoca ile bağlantıya geçerken “tek amacım olabildiğince çok teknik öğrenmek” deyince onlara çekici gelmeyebilir. “Araştırma alanınız hakkında bilgi edindim, X, Y, Z konusu ilgimi çekiyor, sizinle yazın staj yapma olasılıkları varsa nedir merak ediyorum” diye yaklaşmak daha iyi sonuç verecektir diye düşünüyorum. Özetle, bu senin işini zorlaştırıyor, yani oturup makaleleri okuman biraz bu hocalar ne yapıyor anlaman lazım. Ama olması gereken de bu. Daha konsept bazlı yaklaşmak. Senin ne ilgini çekiyor, seni ne meraklandırıyor. Nobel ödülü alacak fikirlerle gelmeni beklemiyoruz elbet. Ama biraz okumuş merak etmiş olmanı, bilimsel sorular sorabiliyor olmanı bekliyoruz. Bir de illa ki bütün hayatını o konuya adaman da gerekmiyor, biraz ilgini çeken bir konu olması yeter. En azından makaleleri okuyup biraz analitik düşünebiliyor musun, bunu karşındaki hocaya gösterebilirsen olumlu bir cevap alma olasılığın artabilir.
+
+Bir de malesef bu işler hep tanıdıklar aracılığıyla daha kolay oluyor. Daha önce çalıştığın yerlerde senden memnun kaldılarsa, oradaki kişilere bir sorabilirsin, bildikleri, seni bağlantıya sokabilecekleri bir laboratuvar var mı yurt dışında diye.
+
+Aklıma gelen bir başka şey, e-mail gönderdiğin insanların çok meşgul insanlar olduklarını aklından çıkarma. Mesela bana gönderdiğin transkriptin ikinci sayfası ekranda 90 derece dönmüş olduğundan rahat okunmuyor ve uğraşasım gelmedi. Eğer bu transkripti yabancı hocalara göndereceksen, Ders Adı vs gibi alanların İngilizcesi yok (belki sayfanın arkasında vardır bilemiyorum – Bulunduğun okulda İngilizce transkript versiyonu veriyor olabilirler). Özetle, bu dökümanlara en fazla birkaç dakika ayıracak bu insanlar. Ona göre gönderdiğin dökümanların ilk bakışta rahat anlaşılabilir olması çok önemli.
+
+Aklıma gelenler bu kadar. Kusura bakma ancak bu kadar yardımcı olabiliyorum. Umarım gönlüne göre bir şey bulursun. Yurtdışında bir şey bulamazsan da Türkiye’de iyi bir yerler bulmaya çalış. Şevkini kırmasın bu durum. Bol bol oku, vizyonunu genişlet. Merak et, kendine ve başkalarına bilimsel sorular sor.

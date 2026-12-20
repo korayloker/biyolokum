@@ -1,0 +1,76 @@
+---
+layout: default
+title: Kategoriler
+redirect_from:
+  - /category/akademik-kariyer/
+  - /category/anilar-9/
+  - /category/anilar-9/page/2/
+  - /category/ben-duygu-hanim-nasilim/
+  - /category/ben-duygu-hanim-nasilim/page/2/
+  - /category/ben-duygu-hanim-nasilim/page/3/
+  - /category/ben-duygu-hanim-nasilim/page/4/
+  - /category/ben-duygu-hanim-nasilim/page/5/
+  - /category/ben-duygu-hanim-nasilim/page/6/
+  - /category/bilim/
+  - /category/bilim/page/2/
+  - /category/bilim/page/3/
+  - /category/cizimler/
+  - /category/doga/
+  - /category/doga/page/2/
+  - /category/doga/page/3/
+  - /category/doga/page/4/
+  - /category/doktora-sonrasi/
+  - /category/doktora/
+  - /category/doktora/page/2/
+  - /category/doktora/page/3/
+  - /category/edebiyat/
+  - /category/evliya-celebi/
+  - /category/evliya-celebi/page/2/
+  - /category/fotograf/
+  - /category/fotograf/page/2/
+  - /category/gulumseten-isler/
+  - /category/hobi/
+  - /category/hobi/page/2/
+  - /category/kadin-haklari/
+  - /category/kultur-soku/
+  - /category/moleschino-arsivi/
+  - /category/muzik/
+  - /category/new-orleans/
+  - /category/new-orleans/page/2/
+  - /category/new-orleans/page/3/
+  - /category/oha/
+  - /category/open-source/
+  - /category/oyle-oldu-boyle-oldu/
+  - /category/oyle-oldu-boyle-oldu/page/2/
+  - /category/paris/
+  - /category/sakin-olmak-lazim/
+  - /category/savas/
+  - /category/sikca-sorulan-sorular/
+  - /category/sikca-sorulan-sorular/page/2/
+  - /category/sinema/
+  - /category/siportif-genc/
+  - /category/siportif-genc/page/2/
+  - /category/tarih/
+  - /category/uncategorized/
+  - /category/uncategorized/page/2/
+  - /category/uzuntu-ve-muz-kabugu/
+  - /category/victory-is-mine/
+  - /category/victory-is-mine/page/2/
+---
+<article class="post categories">
+  <h1 class="posttitle"><span>Kategoriler</span></h1>
+  <div class="postentry">
+  {%- for c in site.data.categories %}
+    {%- assign key = c[0] %}
+      {%- assign posts = site.categories[key] %}
+    {%- if posts %}
+    <h2 id="{{ c[0] }}">{{ c[1] }} <span class="count">{{ posts.size }}</span></h2>
+    <ul class="title-list">
+      {%- for post in posts %}
+      <li><time datetime="{{ post.date | date_to_xmlschema }}">{% include tarih.html date=post.date %}</time> <a href="{{ post.url }}">{{ post.title }}</a></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  {%- endfor %}
+  </div>
+</article>

@@ -1,0 +1,449 @@
+- id: 46
+  author: Mert Ulas
+  url: http://www.blogger.com/profile/436366
+  date: 2005-11-06 05:24:00
+  body: |
+    Aslinda bilgisayarlarin alt yapisini inceledigimizde bunlarin da insan beyni ornek alinarak yapildigini gorebiliyoruz fakat ne var ki bugun bile bir super bilgisayar icindeki butun parcalar vucudumuzda ki gibi uyumlu ve hizli calismaktan cok uzakta.
+
+    Bazen o kadar uyumlu bir sekilde cok buyuk ve karmasik gorevleri yerine getiriyorlar ki dusunmeden edemiyorum acaba atom bazinda bir bilinc var mi diye… Cunku bu islemler elektrikte ki 0-1 mantigiyla yapilacak gibi degil.
+- id: 47
+  author: meren
+  url: http://cekirdek.uludag.org.tr/~meren/blog/
+  date: 2005-11-06 10:21:00
+  body: |
+    Merhabalar,
+
+    Mert Bey’in görüşlerine bir şeyler eklemek istiyorum müsade ederse,
+
+    &gt; Aslinda bilgisayarlarin
+    &gt; alt yapisini
+    &gt; inceledigimizde bunlarin
+    &gt; da insan beyni ornek
+    &gt; alinarak yapildigini
+    &gt; gorebiliyoruz
+
+    Bilgisayarların günümüzdeki altyapısının, insan beynini insan beyni yapan değerlerin hiç birisini taşımadığını biliyoruz aslında.
+
+    Bilgisayarlar, beynin nasıl hesap yaptığına, verileri nasıl işlediğine dair hiç bir bilgi yokken ortaya çıktılar ve hala beynin nasıl çalıştığına dair elle tutulur, modellenebilir bir bilgi yok bilimin elinde. Neuroscience gelişip merkezi sinir sisteminin işleyişi hakkında modellenebilir teoriler ortaya koymadığı sürece de hesaplama yöntemi olarak insan beynini model alan bilgisayarların yapılabilip yapılamayacağına dair fikrimiz dahi olamaz sanıyorum.
+
+    Elbette, bilgisayarlar çok aptal makineler. O kadar işi nasıl yaptığını kestiremediğiniz muazzam uygulamaları, Çin Seddi’ne benzetebilirsiniz; ne yaptığının farkında olmayan sonlu sayıda insanın her şeyin farkında olan bir veya bir kaç kişi tarafından yönlendirilmesi ile ortaya çıkmış devasa bir yapı.. Bilgisayarlardaki sonlu ve ilkel instruction’ları kullanarak ortaya çıkan uygulamaların arkasında da yine ve hala Çin Seddi’ni yapan işçilere neyi nasıl yapacaklarını söyleyen insan beyni var.
+
+    &gt; Cunku bu islemler
+    &gt; elektrikte ki 0-1
+    &gt; mantigiyla yapilacak
+    &gt; gibi degil.
+
+    1 ve 0′ı küçümsemeyin :) Bir elektronun pozisyonunun nelere kadir olduğunu görmek için quantum computing’e bir bakmanızı öneririm, eğer ilginizi çekerse.
+
+    İnsan bedeni içerisinde gerçekleşen işler hala o kadar mistik ve belirsiz ki ben bazen neden tüm yapıtaşlarımla evrendeki entropiye bu kadar karşı çıkıyor, yığılıp kalıp sonra da çürümek yerine mesela şu anda çıkır çıkır bir şeyler yazıyorum, anlayamıyorum. Çok saçma.
+
+    Canlıların içerisindeki varolma isteği nereden geliyor? Yakın bir zamana kadar beynin hesapsal fonksiyonlarını yerine getiren en küçük birimi sanılan beyin hücresi içerisinde dahi çok fazla sayıda bulunan daha küçük hesapsal component’ın yaptıkları şeyleri yapmaya devam etme arzuları nereden geliyor?
+
+    Bunların ötesinde Rodney Brooks ile aynı yapıtaşlarından mütevellit olmamıza rağmen onun yukardaki sorulara verebileceği harika yanıtları varken benim neden yok?
+
+    Karmaşa ve uyum mu istiyorsunuz? Bilgisayar ve yaptığı bütün işler elimizin kiri.. Asıl uyum ve karmaşa, uyumu ve karmaşayı farkeden yerde.
+
+    Selamlar.
+- id: 48
+  author: Anonymous
+  date: 2005-11-06 11:49:00
+  body: |
+    hangi kitapmış o biz de okuyalım
+- id: 49
+  author: Duygu Özpolat Eren
+  url: http://www.blogger.com/profile/10337961
+  date: 2005-11-06 13:56:00
+  body: |
+    “Kitap hangi kitapmış biz de okuyalım” diyen sevgili anonimus, nasıl bir altyapıya sahip olduğunuzu bilemiyorum, ama biyoloji kökeniniz varsa, yabancı ders kitapları arasında “en kalın” kitapların hep “biyokimya” kitapları olduğunu biliyor olabilirsiniz. Fakat bu “[Molecular Biology of the Cell](http://www.amazon.com/exec/obidos/tg/detail/-/0815332181/qid=1131300079/sr=8-1/ref=pd_bbs_1/102-7341164-7310510?v=glance&#38;s=books&#38;n=507846)” kitabı, benim gördüğüm tüm biyokimya kitaplarından kalın (tamam Mükremin tarzı bir yaklaşım oldu, ama öyle işte). Okula taşımakta zorlanıyorum. Biyoloji konusunda belli bir altyapıya sahip değilseniz okumakta zorlanabilirsiniz :). Artık ben bu konularla ilgili popüler bilim kitaplarını pek takip etmediğim için başka bir kitap önerisinde bulunamamakla beraber,
+    [şu](http://www.johnkyrk.com/) adreste çok güzel animasyonlar olduğunu söyleyebilirim.
+
+    Diğer yorumlara gelince,
+    Mert Ulaş, “Bazen o kadar uyumlu bir sekilde cok buyuk ve karmasik gorevleri yerine getiriyorlar ki dusunmeden edemiyorum acaba atom bazinda bir bilinc var mi diye.” demiş.
+
+    Aslında var diyebiliriz böyle bir şey. Kimyasal bir “bilinç” :) Şöyle ki:
+    Vücudumuzdaki önemli işlerin çoğunu proteinlerin yaptığını söyleyebiliriz. Çeşitli işlev ve yapıdaki proteinleri hücrelerimiz üretiyor. Ve bunu yaparken DNA’daki bilgiyi kullanıyorlar. (Fakat bu da pek çok başka proteine ihtiyaç duyan bambaşka bir hikaye, ama şimdilik biz proteinlere yoğunlaşalım). Örneğin yediklerimizi sindiren enzimlerin yapısı protein, ya da DNA kromozom halini alırken kromatin iplik, adeta bir makara görevi gören proteinlere sarılıyor (yazıda bahsetmiştim). Hücrenin içinde dışında olup biten her şeyde bir protein-protein ya da protein-diğer maddeler etkileşimi söz konusu.
+
+    Proteinin yapısına baktığımızda, amino asit adını verdiğimiz, insan vücudunda toplam 20 farklı çeşidi bulunan yapı taşlarından oluştuğunu görüyoruz. Bu amino asitler, kimyasal yapıları itibariyle, negatif ya da pozitif yüklü, nötr, vs şeklinde özelliklere sahip. Kimisi çok küçük, kimisi çok büyük, kimisinin ucunda öyle bir bölge var ki, oraya başka maddeler eklenebiliyor, kimisinin yapısı esnek, kimisi değil… DNA’daki kodun yönlendirmesiyle amino asitler “her protein için spesifik, o proteine has bir şekilde” yanyana ekleniyorlar. Proteinlerin kimisi 5 amino asitten oluşabilirken, kimisinde yüzlerce amino asit olabiliyor. Bir proteine işlevselliğini kazandıran ise, bu iplikteki amino asitlerin birbirleriyle etkileşimleri sonucu oluşturdukları, proteinin 3 boyutlu son hali oluyor. (Elimizde pek çok sicim olduğunu, ve bunların her birini farklı gemici düğümleri haline getirdiğimizi düşünün). Yani diyelim 4 amino asitten oluşan 2 farklı protein var elimizde. Birisinin amino asit dizisi şöyle olsun: 1)çok büyük, 2)negatif yüklü, 3)pozitif yüklü, 4)çok büyük. Bu proteinin ortadaki iki amino asidi birbirine yapışacak, iki uçta kalanlar ise uzantılar gibi olacak (hayalinizde canlandırmaya çalışın, Y harfi gibi birşey). İkinci proteinin amino asit dizilimi de şöyle olsun: 1) pozitif yüklü, 2)çok küçük, 3) çok küçük, 4) negatif yüklü. Eh bu proteinin de ortasındaki amino asitler küçük oldukları için, dıştaki iki zıt yüklü amino asitin yapışmasına izin verecek. (Y harfinin üstündeki boşluğa oturabilecek kadar küçük, sivri uçlu baklava dilimi gibi bir protein hayal edin.) Yani, her ikisindeki amino asit dizilimi farklı olduğu, içerdikleri amino asitlerin özellikleri farklı olduğu için, sonuçta 3 boyutlu hali birbirinden çok farklı iki yapı elde ediyoruz. Ortaokuldan beri beynimize kazınan “anahtar-kilit” “enzim-substrat” tanımlamasında olduğu gibi, bir yapboz parçaları gibi birbirine oturuyor olabilir bu iki protein.
+
+    İşte olaylar bu negatif pozitif yükler, birbirine yapboz gibi oturan şekiller etrafında dönüyor. Belli bir proteinin (diyelim yediğimiz patatesteki nişastayı parçalayan amilaz enziminin) öyle bir yapısı oluyor ki, o yapı ancak gidip belli başka bir yapıya (amilaz ancak nişasta moleküllerine) bağlanıyor. Ve bunu ancak belli bir sıcaklık ya da belli ortam şartlarında yapıyor. Binlerce prtein olduğunu, ortam şartlarının hücre tarafından ayarlanabilir olduğunu düşünün…. Ortaya çıkabilecek kombinasyonları düşünün.
+
+    Daha bitmiyor ki, bir protein başka bir proteinle, ya da basit bir kalsiyum iyonu ile etkileşime girdiğinde, proteinin bu kendine has 3 boyutlu yapısı değişiyor, çünkü amino asitlerin kendi aralarındaki elektriksel etkileşimlerin değişmesine sebep oluyor bu. Diyelim ortada hiçbir şey yokken, proteinin negatif yüklü bir amino asidi, pozitif yüklü bir amino asidiyle etkileşim halinde. Fakat kendisini daha güçlü bir pozitif yük sunulursa, negatif yüklü arkadaş elindekini bırakıp o diğer daha güzel kadının peşinden gidebilir :) Bu da proteinin yapısını değiştirir. Falan filan…
+
+    Çok uzattım biliyorum. Ama yukarıda anlattığım şeyin işin temeli, üniversitenin ilk yılında biyolojiye giriş dersinin konusu olduğunu söylesem, daha neler neler var desem…
+    Anlaşılır olsun, sıkıcı olmasın diye ne kadar çok ayrıntıyı anlatmadığımı söylesem…
+
+    Yani “atom seviyesinde bir bilinç mi var?”a dönecek olursak. İşin özünde çok basit bir mantığa oturtulmuş, ama inanılmaz sayıda kombinasyona olanak tanıyan bir sistem var gibi. Her şeyi hücre seviyesinde öğrenirken insana çok da mantıklı geliyor zamanla olan bitenler (gerçi bugünlerde bana bilim kurgu gelmeye başladı). Ama bütün bunları günlük yaşam içinde düşünmek, insanın bir an durup yaşayan bir varlık olduğunu hissetmesi, kolunu kaldırınca olan bitenleri anlamak için yıllarca okuması gerekmesi… Çok acayip gerçekten.
+
+    Hücre bazında en ufak bir bakteriden, en karmaşık insan hücresine, tüm organizmalar için temel bir mantığın, işleyişin olması… Bir minicik elektronun nelere kadir olması… Çok çok acayip :)
+
+    Son olarak malesef bilgisayarların “nasıl çalıştığına” ilişkin yeterince bilgiye sahip değilim. Bu yüzden beyin ve bilgisayar arasındaki benzerlik, ya da farklılıklar konusunda çok fazla bir şey diyemeyeceğim :) Fakat kocam olacak kişi demiş ki “hala beynin nasıl çalıştığına dair elle tutulur, modellenebilir bir bilgi yok bilimin elinde”. Aslında kimyasal ve hücre bazında pek çok şey biliyoruz. Ama bir bakıma haklıdır kendisi, tam anlamıyla “modellenebilecek” bilgiye sahip değiliz. Yine de öğrenme, hafıza gibi konuların temelleri hakkında biz okulda birtakım şeyler görmüştük. Ama kimyasal bazda mı, davranışsal bazda mı, organ bazında mı, hücre bazında mı bakıyoruz olaya? Ve tabi ki beyin hakkında bildiklerimiz, ondan bir model alet yapıp haydi kullanalım diyebeleceğimiz seviyede değil. (Ya da 5000 parçalık bir yapboz gibi, elimizde paraçalar bar ama birleştirilmeleri gerekiyor.) Yine de ben neuroscience konusunda çok bilgili bir insan değilim, bu yüzden keşke konusunun uzmanı biri olsa da bizi aydınlatsa diyor, ders çalışmaya geri dönüyorum.
+- id: 50
+  author: Anonymous
+  date: 2005-11-06 15:00:00
+  body: |
+    Mert Ulas’in “Bazen o kadar uyumlu bir sekilde cok buyuk ve karmasik gorevleri yerine getiriyorlar ki dusunmeden edemiyorum acaba atom bazinda bir bilinc var mi diye.” sözünü ben bilgisayarlar için söylediğini düşünmüş ve ona göre yanıt vermiştim, Duygu Hanımlar da metabolizma faaliyetleri anlamında söylediğini düşünmüş, ben tam olarak işime geldiği gibi algılamışım yani çok üzgünüm.
+
+    Ayrıca şimdi karar verdim, bu yorumu anonim olarak göndereceğim.
+- id: 51
+  author: Anonymous
+  date: 2005-11-06 15:08:00
+  body: |
+    Ben yanlış anlamışım, :)) Mert bilgisayarlardan bahsediyor :)
+
+    kafam bu aralar hücrelerle fazla meşgul, kusura bakmayınız efenim :)
+
+    sanırım düşündüm de, ben de bu yorumu bir anonimus olarak göndereceğim.
+- id: 52
+  author: dilay
+  date: 2005-11-06 15:24:00
+  body: |
+    siz böyle yazadurun ve de hatta utancınızdan anonimus olun, ben dilay olarak yazip bu okuduklarımın tek bi kelimesine bile anlam veremeyip azımın açildigiyla kalcam:) ve de ısrarla sonuna kadar okumaya devam edicem lan dur okıyım bi, sonuna kadar okursam anlarım belki diye düşünerekten ama asla anlamıcam:)
+- id: 53
+  author: Anonymous
+  date: 2005-11-06 15:37:00
+  body: |
+    ya bisey sorcam Dilay, hic mi anlasilmiyor yani benim anlattiklarim simdi. yoksa korktugum basima geldi, cok bilince hic bilmeyene anlatamayanlardan mi oldum?
+
+    sıkıcı bir konu gibi gorundugu icin yeterince dikkatli okumuyorsundur belki. bana hep öyle oluyor. kendimi anlamaya zorlayınca biraz anlıyorum. :)
+
+    (bu arada ben kendi kocamin dokturduklerinin tamamini ucuncu okuyusumda anladim eheheh, itiraf.com)
+
+    imza ananimis
+- id: 54
+  author: Anonymous
+  date: 2005-11-06 16:43:00
+  body: |
+    Ben tüm bu olup bitenleri aydınlığa kavuşturmak için Sn. Mert Ulaş’ı bu görüşmeye dahil etmek istiyorum.
+
+    Entry yazarlarının kendi kendilerini düşürdükleri bu hezeyan durumdan başka bir sorun yokken neden kendisinin çağırıldığına anlam verememesini engellemek için de Mert Beylerden “beynin vücuttaki görevi kanı soğutmaktır, asıl zeka ve düşünce kalp tarafından sağlanır” görüşünün Aristo’ya mı yoksa Hipokrat’a mı ait olduğunu açıklığa kavuşturmasını da rica ediyorum.
+
+    Selamlar,
+    Meren the Anonymous’tan bir kademe düşük.
+- id: 55
+  author: Mert Ulas
+  url: http://www.blogger.com/profile/436366
+  date: 2005-11-06 17:55:00
+  body: |
+    Boyle bir tartisma basladigini gorunce hem sasirdim hem de mutlu oldum bu konularda kafa yorulmasina. Ben de uzunca bir yazi ile aciklayacagim tam olarak ne demek istedigimi ama su anda okul icin onemli projeyi yetistirmem lazim, saniyorum yarin zaman bulabilcem uzun uzun yazmaya :)
+- id: 56
+  author: Mert Ulas
+  url: http://www.blogger.com/profile/436366
+  date: 2005-11-07 03:47:00
+  body: |
+    Merhabalar,
+
+    Oncelikle “Bazen o kadar uyumlu bir sekilde cok buyuk ve karmasik gorevleri yerine getiriyorlar ki dusunmeden edemiyorum acaba atom bazinda bir bilinc var mi diye… ”
+    sozumu aslinda insan metabolizmasi icin soylemistim, fakat ne var ki atomlar bilgisayarlarin icinde de var olmakta, tum maddelerde oldugu gibi. Fakat insan beyninde bunlarin cok daha verimli calismasinin bir sebebi var:
+    (bu arada Murat Bey’in bilgisayarlarin islemleri icin cin seddi benzetmesi cok dogru bence de)
+
+    Bence insan metabolizmasini bilgisayarlardan ayiran en onemli ozellik atomlarin sadece var olup olmamasiyla degil, “baska” ozellikleriyle ya da belki “bilinci” ile de etkilesime geciyor olmasi, halbuki bilgisayarlar o atomun sadece varligina gore islem yapmaya programlanmis. 1-0 mantigiyla kastetmek istedigim buydu.
+
+    Bende basite indirgeyip bir ornek vermek istiyorum, diyelim ki bilgisayar bir islem yapacak, 10 tane elektronu belli bir noktaya gonderiyor ve bunlar varis noktasina geldiginde tamam benim son noktamda 10 elektron var sinyali aldim diyor. Yani tamamiyle bunlarin var ya da yok olmasi ile ilgileniyor. Biyoloji bilgim yeterli degil fakat tahminimce beynimizde bu cok daha farkli yapiliyor olmali, belki de beynimizde bir iletim yapilacaksa 10 elektronu bir yere yollamak yerine bu elektronlar aralarinda etkilesime gecerek sadece bir elektronun varis noktasina varmasi yeterli olabiliyordur. Ama dedigim gibi bu tamamiyle bir varsayim yeterli bilgim olmadigi icin.
+
+    Duygu hanim’in yazdiklarindan anladigim kadariyla proteinlerin birbirleriyle olan birlesmelerinde, bu kadar olasiligin icinde kendi es “yap-boz”unu bulmasinda bile bir bilinc’den ya da etkilesimden soz edebiliriz.
+
+    Kuantum fiziginde bahsedilen isigin duruma gore hem dalga hem de madde ozelligi tasiyabilmesi de belki bu bilincin isareti olabilir.
+
+    Kisaca bence bilgisayarlar ile insan beyni arasindaki fark bilgisayarlar insanlar tarafindan sadece 0-1 ozelliklerine gore islem yapabilmeye programlanmisken, insan beyni bence bundan cok daha karmasik ve elektronlari “kucumsemeyerek” onlarin birbirleri ile olan etkilesiminden de faydalanmakta ve cok daha komplex islemleri biz farkina bile varmadan yapabilmekte.
+
+    Kuantum bilgisayarlari hakkinda bir iki yazi okumustum, sanirim orada 1-0 mantigini (ve ara degerleri) cok farkli olarak kullanmislar. Bana cok ilginc gelen baska bir calisma okudum burada (<http://www.sciencedaily.com/releases/2005/04/050427201634.htm>). Bu calismada E. coli bacteria’sini programlamayi basarmislar, bir bakima organik bir bilgisayar. Doga ile teknolojinin geciken bulusmasi belki de bu olabilir.
+
+    Son olarak ilk bilgisayarlar programlanirken belki beyin hakkinda hic bir sey bilinmiyordu ama sonucta bunu programlayanin bir insan beyni oldugunu dusunursek belki de tam olarak bilincli olmasa da kendine benzettigini dusunuyorum.(ornek olarak insandaki kalici ve onbellek kavraminin bir bakima bilgisayarlarda da bulunmasi)
+
+    Tesekkurler :)
+- id: 57
+  author: dilay
+  date: 2005-11-07 14:42:00
+  body: |
+    yok be güselim bunlar bana çok yabancı pek bi uzak konular o yüsden anlamıyorumdur heralde ya da gerizekalıyımdır mesela daha yüksek bi ihtimalle ondan anlamıyorumdur:) yani senin anlatmanla ya da anlatamadığını düşünmenle bi alakası yok.. sen sıkma güsel canını.. ama bu tartışmanın gidebileceği yerler konusunda endişelenmeye başladım özellikle sevgili eşinizin gaz verme ustalığı karşısında:) yani bırak tartışmayı ben azıma sinek kaçcak diye kokuyorum. ne banalım di mi:) burda benden bu kadar çıkıyo işte..
+- id: 58
+  author: Duygu Özpolat Eren
+  url: http://www.blogger.com/profile/10337961
+  date: 2005-11-08 03:30:00
+  body: |
+    Gecenin 3′ü oldu. Sınav da var çarşambaya. Daha konuları bitirmedim. Acaba ben kafayı peynir ekmekle mi yedim? (ah bi beyaz peynir olsa da yesem, yok ki burda.)
+
+    Neyse dayanamıyor ve cevap yazıyorum, sonra da yatıcam. (Fırat’çım sen bunları okuyorsan, diğer “boyuttaki” tartışmamız aklımda, çarşambadan sonra bir cevap da sana geliyor:))
+
+    Once hemen Dilay’ıma iki lafım var:
+    Canım benim, sen zeki bir karısın. Bak şimdi burda bunları yazıyoruz ama ben kaç sene biyoloji eğitimi almış bir insanım da o yüzden bidir bidir konuşuyorum, Mert Ulaş belli ki bilgisayar, bilim vs konularıyla ilgili bir insan, eh o da o yüzden konuşuyor, sayın A. Murat Eren’e gelince, kendisinin bilgisayar konusundaki dehası malum, fakat biyoloji konusunda sırf ukalalığından atıp tutuyor :) Eh sen bi Dilay olarak, biyolojiyi geride bırakalı orta okul olmuş, bilgisayar ve internet alemine olan uzak duruşu ile ünlü, ukala olmaktan son derece uzak, tatlı bir karakter olduğundan, bunları anlamaman çok da doğal olabilir pekala :) bundan bir sonraki blog yazısında “eee Deyvid Linç ne kadar denişik filmler yapıyor” diye bir konu işleyeyim de sen de bizim anlamayacağımız bişeyler yazıver. Ya da Paris’te neler oluyor dostum? Fransa’da sosyal yapı???
+
+    Gelelim Mert Bey’in dediklerine… (biyolokum, beyaz laboratuvar önlüğünü giyer ve ciddiyetini takınır.) (zor soruları da en sona bırakmayı severim:)
+
+    Mert Bey demis ki: Bence insan metabolizmasini bilgisayarlardan ayiran en onemli ozellik atomlarin sadece var olup olmamasiyla degil, “baska” ozellikleriyle ya da belki “bilinci” ile de etkilesime geciyor olmasi…
+
+    Ben bu konuda şöyle düşünüyorum: dünyadaki her şey atomlardan oluşuyor değil mi. Canlılar da cansızlar da. Bir canlıyı canlı yapan nedir? Şimdi şu iğrenç hafızam o zamanında öğrendiğim nefis fizik bilgilerini hatırlayabilseydi size biraz termodinamiğin ikinci yasasından, entropiden falan bahsederdim (Dilay koptun di mi:). Ama kısaca, ve bence, canlıyı canlı yapan, kendi enerjisini üretip, o enerjiyi kullanarak ayakta durması, çeşitli faaliyetler yürütmesi, sonuçta gelişmesi ya da çoğalması… (yani enerjiyi kullanarak entropiye karşı koyması – umarım doğru bir söylem olmuştur. Fizikçiler neredesiniz?) Yani acaba şöyle diyebilir miyiz? Aslında bilgisayarın elektronları, ataomları ile bir canlınınkiler arasında hiçbir fark yok. Canlıdaki fark, bir canlı yapıda öyle atomlar, öyle başka büyük moleküller yapılar meydana getiriyor ki, bir kere o yapı ve organizsayon oluştuktan sonra, kendini bir şekilde devam ettiriyor. Yani mistik bir atom “bilinci” bana pek mantıklı duyulmuyor :)
+
+    Beni hayretlere düşüren, tüm bu basit yapıtaşlarının, o onbinler milyonlarca kombinasyonları sonucu, bir şekilde bu karmaşık, inanılmaz yapıları oluşturmaları ve işlemleri yürütmeleri. Yani, mesela, canlıları oluşturan organik moleküllerin yapısında, periyodik cetveldeki o onlarca atomdan sadece karbon, hidrojen, oksijen ve azot çoğunlukta. (elbette demir, sodyum vs de var vücutta ama bunlar ana madde yukarıda saydıklarım).
+
+    Keza, beyin konusunda. Aslında yukarıdaki gibi bir durum söz konusu bence. Çok temel ve bilinen bazı yapılar ve işlemler var (sinir hücreleri, hücrelerin özel yapıda akson adı verilen ve diğer hücrelerle bağlantı sağlayan uzantıları, ve aksonlar aracılığıyla iletilen sinyaller….vs) Ama bence, bunlar beyinde öyle kombinasyonlarda, öyle karmaşık işlem ağları, vs’ler oluşturuyorlar ki, beynin nasıl çalıştığını çözmek bir muamma oluyor. (Hani bir elektrik devresini oluşturan direnç, kablo, pil vs bütün bunlar basit yapılar, elektriğin nasıl iletildiğini, bu yapıların teker teker nasıl çalıştığını da biliyoruz. Ama bütün bu basit yapılarla ortaya çok karmaşık bir devre çıkarmamız mümkün.)
+
+    Bilinci nasıl tanımlıyoruz. Aslında bu çok önemli bence.
+
+    Ama benim özünde söylemeye çalıştığım, canlılarda olup biten her şeyin de temelde bir 0-1 kadar sade ve basit, ama büyük bir kombinasyon – çeşitlilik yaratma gücüne sahip olması, ve bu sebepten dolayı da bir o kadar “anlaşılması güç karmaşıklıkta” yapılar oluşturup işler yapabilmesi…
+
+    Son olarak, son paragrafta yazdıklarınız mantıklı göründü. Ama burada yine önemli bir ayrıntı var. Hücre bazında mı, organ bazında mı konuşuyoruz? Sinir hücrelerinin nasıl çalıştığını bilen bir insan olarak, bilgisayarların temel çalışma prensibinin (artık 0lar 1ler diyelim şu cahil halimizle) daha önce Meren’in de belitmiş olduğu gibi insan beyninin temel yapısıyla bir alakası yok. Ama, beynin bir organ olarak, hafıza, ön bellek vs gibi özelliklerinin bilgisayarda da bulunması, elbette insanın bilinçli bir tercihi.
+
+    Gecenin bu saatinde, ve sınav var stresi ile ancak bu kadar oldu :))
+
+    sevgiler saygılar
+- id: 59
+  author: Duygu Özpolat Eren
+  url: http://www.blogger.com/profile/10337961
+  date: 2005-11-08 03:36:00
+  body: |
+    bu arada önemli ve ilginç bir şey de şu ki: bütün canlılar, hep başka canlılar tarafından meydana getiriliyor. yani “laylayloom, haydi bugün hücre yapıyoruz” diyemiyoruz. bütün hücreleri başka hücreler yapıyor. (hücre bölünmesi).
+
+    kafalar iyice karıştı di mi… hayatın anlamı kim?
+- id: 60
+  author: lithaen
+  date: 2005-11-08 05:46:00
+  body: |
+    Okuyorum Duygucuğum, hatta dün birşeyler yazmaya yeltendim…(hatta yazdım bile)Sonra “Yine işkembe’den sıkıyosun Fırat Sie!..” diip sildim bile..Benim gayet ahkam kesebileceğim potansiyele sahip bu konuda da (Hatırlarsan;hayatın çözümlenmesi,”Pi” filmini saçma buluşum ve kafanı şişirmem)adımın geçmesi ve “Döncem ben sana” denmesi gayet hoşuma gitti :P
+
+    Yine de bu konu hakkında diyeceğim o’dur ki… Allaan işine garışmaaayıııııınn…
+
+    Benim de o tartışmaya ekleyeceklerim var sanırım…senden cevap bekliyorum… Neyse ben daha fazla bölmeden tartışanlara saygılar sunuyorum…
+
+    fIrat
+- id: 61
+  author: Anonymous
+  date: 2005-11-08 06:00:00
+  body: |
+    Merhaba,
+    Aslında en gelişmiş organizmalar olarak(bu da bir teori.) henüz anlayamadığımız birçok şey var. Ben çok basit bir örnek vereyim. Mesela burada konuşulan konunun konuşuluyor olması, milyonlarca konu arasından seçilmiş olması bir raslantı mı, değil mi?(Kulağa garip geliyor ama anlatım bozukluğu yok, baktım ben.) Uzatmadan kendi yanıtımı vereyim verebilirsem. İki insan düşünün, birbirlerinin varlığından bile haberleri yok. Birisi -ki bu erkek olan- nikotinli kodlarla sabahlara kadar uğraşıp çok cici programlar yazıyor, insanların hayatını kolaylaştıran bilgisayarlara şunu şöyle yapacaksın tamam mı, olmadı şöyle yapacaksın diye emirler yağdırıyor :) Diğeri de -ki bu da hanımefendi- büyük ihtimalle hücre, doku, organ, indirgenemez komplekslik, biliçli tasarım vs. gibi kavramlarla uğraşıyor. Neyse bunlar birgün aslında olmayan bir yerlerde karşılaşıp tanışıyorlar. Üstelik bir de evleniyorlar. Sonra bu konunun burada, bu kıvamda konuşulmasına sebep oluyorlar, çok da güzel yapıyorlar. Ama beni şaşırtan bu değil. Ben ikisini de tanımam gerçek hayatta. Olsun, Wunjo da Evreniz de çok güzel yazarlar yazacaklarını. Hala vakit buldukça sanal sanal okuruz kendilerini :)
+    Yazdıklarım kendi soruma bir yanıt olmadı ama dikkatli okuyanlar konu ile ilgili bir iki kırıntı bulabilirler. Bulamayanlar için de bu bencilce bir entry zaten diyeceğim :)
+    Konunun devamını dikkatle, ilgiyle okuyacağım…
+    Sınavda başarılar dileyip bitiriyorum.
+
+    cLmR –&gt; Öz+Anonimus
+- id: 62
+  author: meren
+  url: http://cekirdek.uludag.org.tr/~meren/blog/
+  date: 2005-11-08 09:12:00
+  body: |
+    Mert bey,
+
+    *“Bence insan metabolizmasini bilgisayarlardan ayiran en onemli ozellik atomlarin sadece var olup olmamasiyla degil, “baska” ozellikleriyle ya da belki “bilinci” ile de etkilesime geciyor olmasi, halbuki bilgisayarlar o atomun sadece varligina gore islem yapmaya programlanmis.”*
+
+    Tam bir cevap niteliğinde olmasa da bu konudaki vizyonunuzun yenilenmesi için size Rodney A. Brooks’un “[Flesh and Machines](http://www.amazon.com/exec/obidos/tg/detail/-/0375420797/qid=1131462619/sr=8-1/ref=pd_bbs_1/104-0406840-4323902?v=glance&#38;s=books&#38;n=507846)” isimli kitabını okumanızı şiddetle tavsiye ederim (kendisi MIT’nin AI laboratuvarlarının başında şu anda, Dilay hanımlara hususi olarak öneriyorum, onu okuduktan sonra aklına bir sürü güzel şey geleceğinden ve iyi ki okumuşum diyeceğinden eminim).. Brooks’un görüşleri ile beraber insanın bilgisayarlara, robotlara, insanlara ve “amaç” dediğimiz şeye bakışı çok değişiyor.. Bunun ötesinde çok güzel bir tarih kitabı olarak da okunabilir (bilgisayardan müthiş anlıyor olmanız kesinlikle şart değil)..
+
+    Şeediyim dedim aklıma gelmişken.
+
+    (Ayrıca Öz Anonymous kişisine iltifat etmek gibi bir amacı olmamasına rağmen okunduğunda iltifat izlenimi uyandıran sözlerinden ötürü açizane teşekkür ederim :) Dilay hanım hastanızız ailecek, s’il vous plaît yani)
+
+    Acil çıkış.
+
+    Selamlar.
+- id: 63
+  author: rickytick,namı diğer tekno anne
+  date: 2005-11-09 07:40:00
+  body: |
+    Alla allaaaa..ben mi doordum bu çocuuu gıı? neler yazışıp çizişiyo bunlar bööle?Dilaycım ben de hiiiç bişeycikler anlamadım canım..Ama senin anlamadığnı bilmek beni ferahlattı,ortamın salağı olmak istemem,ancaaakkbizim gib sanat insanlarının aklı ermiyo bu hücresel dandirilere diimi?
+    Düygüüüm accık da günlük hayattan felan da bahset ara sıra e mi?bak beyaz peyniri özlemişsin onu anladım canım..ahhh ahh! Gadın buldurumuzun beyaz beynirleri, keçi peynirleri ne güzel olur..Bööle makarnada börekte sarma aşında uzaaar gider kaşar gibi..ohhh Haşgeşli bi sarma aşı göndersem sana ne güzel olurdu di mi?bak bi daa gelişinde erzak kolisi hazırlasak götürebilcen mi Amerikalara? He kuzum?
+- id: 64
+  author: Duygu Özpolat Eren
+  url: http://www.blogger.com/profile/10337961
+  date: 2005-11-10 11:17:00
+  body: |
+    haaa tabi anlamadın ne konuşuyo bunlar, sarmaaşı de, yok burdur peyniri de, beni burda şişir iyce di mi, ulen nası annesin kadın sen :P sarmaaşı öyle kutuya konup amerikaya getirilir mi ayol, ama sen bana firigofirik kargo et istersen Sıdıka hesabı. hayret bişi. :) aldın beni benden bir sarmaaşı kelimesi ile, o vakit ne bir protein kaldı ne bir bilim. ben en iyisi uyuyayım. zaten acayip bir gün geçirdim yazcam nasipse kısmetse.
+- id: 65
+  author: Serdar Güler
+  url: http://www.blogger.com/profile/9534004
+  date: 2005-11-12 05:36:00
+  body: |
+    İlginç bir tartışma olmuş valla. Ben de tek hücreliler metabolizması çalışan birisi olarak küçük bir yorumda bulunayım.
+
+    Şimdiye kadar tek hücreli canlıların kendilerini her ortamda maksimum büyüme sağlayacak şekilde optimize ettikleri düşünülürdü. Ancak İsviçreli bilim adamı  [Sauer ve grubu](http://www.imsb.ethz.ch/researchgroup/sauer/index)  geçen sene Nature Genetics’te çıkan makalelerinde bunun Bacillus türleri yanlış olduğunu gösterdiler.
+
+    Bacillus Subtilis üzerinde yaptıları 137 mutasyon sonucu bazı mutantların wild type Bacillus Subtilis’ten daha fazla ürediğini buldular ve eğer eskiden kabul edilen inanış doğru olsaydı bu mümkün olmayacaktı.
+
+    Ancak daha üst düzey canlılara gittiğimiz zaman mesela bir eukaryor olan ekmek mayasında (S. Cerevisiae) eski inanışın hala doğru olduğu görülür.
+
+    Bu konuda benim yorumum, herhangi bir canlının daha üst düzey bir yaşam formuna dönüşmek için Bacillus gibi kaynakları idareli kullanıp yaşamını sürdürmeye çalışan bir kimlikten maya gibi kaynakları tüketip sonrasını düşünmeden yayılmaya çalışan bir kimliğe dönüşmesi gerektiği. Hatta şu an bütün dünyaya hakim olduğunu iddia eden insanoğlu bunu sadece içinde bulunduğu yaşam şartlarında değil mümkün olan her şekilde yapıyor. Mesela bir [örnek](http://www.whitehouse.gov/).
+
+    Bir arkadaş da atom düzeyinde bilinç var mı diye sormuş ilk yorumda.
+
+    Ben de insan düzeyinde bilinç var mı? diye sorayım o zaman. Yoksa hayatın 1-0 ı olan A-T-C-G lerden bize aktarılan bir akgözlülük mü medeniyet ve bilinç dediğimiz şeyler?
+- id: 66
+  author: Mert Ulas
+  url: http://www.blogger.com/profile/436366
+  date: 2005-11-13 03:03:00
+  body: |
+    Murat bey bahsettiginiz kitabi okumaya calisacagim tesekkurler :)
+
+    Serdar Bey, bilinc bu acgozlulugun farkina varip buna gore karar almakta yatiyor yoksa her insanin ayni “bilinc” seviyesinde oldugunu zaten soyleyemeyiz :)
+- id: 67
+  author: Anonim
+  date: 2007-09-19 16:55:00
+  body: |
+    atommu küçük hücremi
+- id: 68
+  author: BARAN
+  url: http://WQE3TR
+  date: 2007-12-03 17:33:00
+  body: |
+    ATOMMU BÜYÜK HÜCREMİ
+- id: 69
+  author: hasan
+  date: 2007-12-07 14:34:00
+  body: |
+    ya atom mu büyük hücremi ne olur cok acil
+- id: 70
+  author: hasan
+  date: 2007-12-07 14:36:00
+  body: |
+    ya baran cevbı bulabildinse yaz bu sayfada ben okurum
+- id: 71
+  author: meren
+  url: http://meren.org
+  date: 2007-12-07 22:36:00
+  body: |
+    Sevgili Baran, özellikle de Hasan,
+
+    Atom daha büyük.
+
+    Çünkü atomlar, bir çok hücrenin bir araya gelmesi ile oluşurlar.
+
+    Hücrelerin bir araya gelmesi ile oluşan bu atomların bazılarına organizma, bazılarına da madde adı verilir. Çok özel durumlarda ise cisim de dendiği görülmüştür. Cisimler, madde hücrelerinin tek tek işlenmesi ile oluşan şekilli organizma maddeleridirler ve bununla ilgilenen bilim dalına da nanoteknoloji denir.
+
+    Bir organizmalardaki hücrelerin her biri aynı anda bölünmeye kalkarsa organizma patlar ve hem kendisine hem de etrafındakilere zarar verir. Örneğin 1945 yılında Japonya’nın Hiroşima kentinde gerçekleşen benzeri bir patlamada bir çok insan hayatını kaybetmiştir ve ortaya saçılan kötü niyetli hücreler sonraki nesillerin çeşitli hastalıklara sahip olmasına neden olmuştur (bütün bu kötü niyetli hücreler Amerika devleti tarafından bir araya getirilmiştir ve bu yüzden kimse Amerika’yı sevmez).
+
+    Ayrıca hücreler canlı oldukları için, haliyle zaman içerisinde ölürler (çünkü Allah her canlının ölümü tatmasını istemiştir, sebebi henüz bilinmese de herkes riayet eder görünmektedir). Eh, maddenin en küçük yapı taşı da hücre olduğu için, zaman içerisinde ölen hücreler yavaş yavaş maddenin de ölümüne sebep olurlar (mesela demirin üzerinde biriken ve halk arasında ‘pas’ olarak bilinen şey aslında üst üste yığılmış ölü demir hücreleridir). İnsanlık maddenin bu bozulma ve nihayetinde ölüm durumunu termodinamiğin ikinci yasası ile açıklamaya çalışmıştır fakat büyük Türk düşünürü Adnan hoca bunun yanıtını Kur’an içerisinde bulmuş ve bilim dünyasını şaşkına çevirmiştir. Şimdi orada burada konferanslar vermekte, hücrelerine tüm dünyayı gezdirmektedir (hücrelerini gezdirirsen sıkılmazlar ve sıkılmayınca da geç ölürler, bu yüzden kuyruklu yıldızlardaki hücreler hiç ölmezler, bildiğin gibi kuyruklu yıldızlar o gezegen senin bu gezegen benim dolaşan gök cisimleridir Hasan’cığım).
+
+    Ayrıca bazen olağanüstü sayıda hücre bir araya gelip gezegen dediğimiz gök cisimlerini oluştururlar. Bu kontrolsüz bir arada olma durumu sonucu oluşan bu gök cisimlerine kainatın tümörleri de denir ve hem doktorlar hem de Allah onların yok olmalarını ister (çünkü tümörler zararlıdırlar). Gezegenlerdeki hücreler ise Allah -ve biraz da doktor- korkusu nedeni ile bir arada olmak ister birbirlerine sıkı sıkıya tutunurlar. Birbirlerini o kadar sıkı tutarlar ki bu bir arada olma isteği diğer gezegenleri bile etkiler ve bu durum kainatta bir denge oluşturur (sırf bu denge sayesinde mesela Ay düşüp dünyaya çarpmaz, ya da uzaklaşıp gitmez). Fizikçiler bir çok yol denese de bu çekim kuvvetlerini anlayamamışlardır, bunun asıl sebebi Allah korkusudur.
+
+    Bir diğer bilgi de şudur: eskiden maddenin en küçük yapı taşı olan hücrenin bölünemeyeceğine dair bir görüş hakimdi. Fakat Atatürk, bu görüşün yanlış olduğunu ve hücrelerin bölünebildiklerini buldu. Hem bu yüzden hem de yaptığı diğer harika şeyler sebebiyle kalbimizde yaşıyor.
+
+    Umarım biraz da olsa yardımcı olabilmişimdir Hasan. Senden ricam bu yazıyı defterine geçir ve sakla;
+    bu bilgileri sakın aklından çıkarma, öğretmenine de çok selamlarımı söyle.
+
+    Sevgiler.
+- id: 72
+  author: ahsen
+  date: 2008-12-12 15:32:00
+  body: |
+    ya çok teşekkütr ederim burada atommu daha büyük hücremi onu buldum ya
+- id: 73
+  author: ayşe
+  date: 2008-12-12 15:33:00
+  body: |
+    ya burda atomu daha büyük hücremi o soruyu buldum be çok teşekkürler atom hücrelerden oluşuo be arkadaşlar sizlere de tavsiye ederim
+- id: 74
+  author: riemann
+  url: http://nodrylight.wordpress.com/
+  date: 2008-12-12 19:14:00
+  body: |
+    rodney brooks’un flesh and machines’ini derhal sipariş ediyorum, başka benzer kitap önerileri de varsa çok makbule geçer.
+- id: 75
+  author: tumay
+  date: 2008-12-12 23:22:00
+  body: |
+    ya benim de kafam karisti peki DNA mi buyuk gen mi? RNA cansizlarda DNA canlilarda mi oluyodu? Acele cevap lutfen.
+- id: 3547
+  author: Ahmet Alpat
+  url: http://ahmetalpat.wordpress.com
+  date: 2009-09-25 10:04:00
+  body: |
+    Sevgili Tümay;
+
+    Meren Bey’ in bildiklerini anlatış tarzından aldığım ilhamla ben de sizin sorunuza cevap vermek isterim. Bu arada da Meren Bey’ e verdiği zihin açıcı bilgilerden ötürü teşekkür ederim.
+
+    Önce cevabı sonra da açıklamasını yazmak istiyorum. DNA daha büyüktür. Varlığın yapı taşı olan hücreler birleşerek geni oluştururlar. Genlerin birbiriyle bağlantı tiplerine de “Genotip” denir. Burada enteresan bir bilgi vermek isterim; Amerika yerlilerinden Geronimo’ nun anısına Genotip’ e genotip denilmiştir. Türkçeye geçerken de bu kelime tabii ki bir takım bozulmalara uğramıştır.
+
+    Geçen haftalarda bir Amerikalı( Gene D. Matlock)’ nın Türklerin dünyadaki tüm insanların atası olduğuyla ilgili bir kitabı çıktığı haberi yayınlandı gazetelerde. Buradan bakabilirsin: (<http://www.haber24.com/Teknoloji/1-61490/Tum-insanlarin-atasi-Turkler.html>) Şimdi Geronimoyla ne alakası var bunların diyebilirsin. Aşağıda açıklamaya çalışayım.
+
+    Asya kıtasıyla Amerika kıtasının arasındaki boğazın donup, Türklerin oradan Amerika’ ya göç ettiği, oradaki kızılderililerin de kökeni olduğu iddiasını Atatürk araştırtıp teoriden öte bir gerçek olduğunu ispatlamıştır. Buradan(<http://is-is.facebook.com/topic.php?uid=121963735034&topic=8044>) ve buradan(<http://www.yeseviforum.com/showthread.php?t=1063>) inceleyebilirsin. Güney Amerikadaki Aztek ve Maya uygarlığı da Türk kültürünün izlerini taşımaktadır.
+
+    Günümüze gelecek olursak. Hücreleri bozulmuş DNAlara ve DNAları bozan hücrelere bildiğiniz gibi virüs denir. Bilgisayarlardaki virüsler de programlama dilleriyle ne yapacağı ayarlanmış DNAlardan oluşur. Googleda arayarak bulabileceğin “İnsan Genomu Projesi” de bu bağlamda başlatılan bir çalışmadır. İlk yorumlarda bahsedilen bilgisayar mimarisi, haberleşme protokolleri vs. gibi konuları da arkadaşlar bu çerçevede tartışıyorlar.
+
+    İkinci soruna gelecek olursak yukarıda anlattığımız konulardan RNAnın da DNAnın da cansızlarda bulunduğunu kolayca çıkarabiliriz. Umarım yardımcı olabilmişimdir. Daha fazla aklına takılan konuları çekinmeden sorabilirsin. Meren Bey de ben de elimizden geldiğince yardımcı olmaya çalışırız. Meren Bey benden biraz daha bilgilidir bu hususlarda.
+- id: 4014
+  author: LoRe
+  url: http://xat.com/wwwerolerol
+  date: 2009-12-03 01:05:00
+  body: |
+    bu site olmasaydı hayatta bulamazdım saoll…..xD
+- id: 4028
+  author: pegasus
+  date: 2009-12-03 10:43:00
+  body: |
+    ben ce atom süper ama ben atom u 13 aşın da öğrendim
+- id: 4258
+  author: cekicenxx
+  date: 2009-12-16 16:17:00
+  body: |
+    kardeş saol
+- id: 4616
+  author: Kaan
+  url: http://www.kaankorkmaz.com
+  date: 2010-01-03 12:05:00
+  body: |
+    Aslında bi yerde hücre öldüğünde atomlarına ayrıldığını duymuştum o zaman hücre daha büyük olur.
+- id: 5101
+  author: nil
+  date: 2010-02-03 09:37:00
+  body: |
+    bu soruya düzgün bi cevap verebilen yokmu lütfen gerekli acill!
+- id: 5102
+  author: ege
+  date: 2010-02-03 09:38:00
+  body: |
+    bu soruya iyi bi cevap arıyorum bende arkadaşlar
+- id: 5103
+  author: balck blue miray
+  date: 2010-02-03 09:39:00
+  body: |
+    evet lütfen bu sorunun cevabına ihtiyacım var
+- id: 5104
+  author: saiddias
+  date: 2010-02-03 09:40:00
+  body: |
+    bende sorunun cevabını bulamadım yardım edin lütfen
+- id: 5105
+  author: zeynep
+  date: 2010-02-03 09:45:00
+  body: |
+    hücre atomdan daha büyüktür
+- id: 5106
+  author: aşşis
+  date: 2010-02-03 09:45:00
+  body: |
+    evet kanıtlanmış bir bilgi zeynep in verdiği bilgi doğru hücre daha büyüktür
+- id: 5107
+  author: nil
+  date: 2010-02-03 09:47:00
+  body: |
+    teşekkürler zeynep =) çok çok çokk mutlu oldum sonunda sorumun cevabını buldum ödevim için gerekliydi memnun oldum xD teşekkür ederimm saol saol çok çok saol =D
+- id: 5108
+  author: zeynep
+  date: 2010-02-03 09:49:00
+  body: |
+    rica ederim nil bilgilerimi paylaşmak beni memnun ediyor üniversiteye gidiyorum o yüzden bilmem normal bu kadar sevinceğini bilseydim daha öncede söyleyebilirdim :) hiç önemli deil sen ödevini yapmaya bak cnm bnm başka bi sorun olursa söyle gene hazır cevaplarım var ;)
+- id: 9321
+  author: burak
+  url: http://......
+  date: 2010-12-10 12:04:00
+  body: |
+    ya bunlar gerçekmii ?
+- id: 10032
+  author: Abdurrahman Demirdöken
+  date: 2011-01-09 06:16:00
+  body: |
+    atom hücreden daha küçüktür.. istiyosanız kanıtlayabilirim…??
+- id: 10040
+  author: ilayyy
+  date: 2011-01-09 12:17:00
+  body: |
+    burdaki cevaplar doğru olabilir ama hücre atomlardan oluşur isterseniz herkese soralımmm
+- id: 10041
+  author: ilayyy
+  date: 2011-01-09 12:18:00
+  body: |
+    bende arastırdım ama yalan yalnış cevaplar var
+- id: 80215
+  author: fen bilgini
+  url: http://google
+  date: 2014-01-05 08:15:00
+  body: |
+    hücre daha büyüktür atomdan çünkü hücrenin yapısında atom bulunmaktadır

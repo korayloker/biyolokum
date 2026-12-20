@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | strip_html }} » {% endif %}{{ site.title }}</title>
+  {%- if page.excerpt %}
+  <meta name="description" content="{{ page.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+  {%- else %}
+  <meta name="description" content="{{ site.description | escape }}">
+  {%- endif %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="/assets/css/biyolokum.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="/" title="Anasayfa"><span class="visually-hidden">Biyolokum — anasayfa</span></a>
+  </header>
+
+  <div id="wrapper">
+    <main id="content">
+      {{ content }}
+    </main>
+    {% include sidebar.html %}
+  </div>
+
+  <footer id="footer">
+    <p>Ey güzel okur. Buraya kadar gelmiş, okumuşsun. Saygılar sunar, gözlerinden öperim..</p>
+  </footer>
+</body>
+</html>

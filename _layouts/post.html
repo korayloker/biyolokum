@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<article class="post">
+  <h1 class="posttitle"><span>{{ page.title }}</span></h1>
+  <p class="postmeta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{% include tarih.html date=page.date %}</time>
+    {%- if page.categories.size > 0 %} · {% for c in page.categories %}<a href="/kategoriler/#{{ c }}">{{ site.data.categories[c] | default: c }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}
+  </p>
+  <div class="postentry">
+    {{ content }}
+  </div>
+</article>
+
+<nav class="post-nav">
+  {%- if page.previous %}
+  <a class="prev" href="{{ page.previous.url }}"><span>← Önceki yazı</span>{{ page.previous.title }}</a>
+  {%- endif %}
+  {%- if page.next %}
+  <a class="next" href="{{ page.next.url }}"><span>Sonraki yazı →</span>{{ page.next.title }}</a>
+  {%- endif %}
+</nav>
+
+{% include comments.html %}
