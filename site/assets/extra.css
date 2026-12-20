@@ -1,0 +1,4 @@
+#wrapper{max-width:960px;margin:0 auto}.navigation{margin:1em 0}.alignleft{float:left}.alignright{float:right}
+img{max-width:100%;height:auto}img[data-missing]{opacity:.35}.postentry iframe{max-width:100%}
+.archivetitle{margin:.5em 0}#commentlist li{margin-bottom:1em}.comments-link{margin-left:1em}
+@media(max-width:800px){#content,#sidebar{float:none!important;width:auto!important;margin:0 1em!important}}
