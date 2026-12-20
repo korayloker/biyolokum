@@ -1,0 +1,85 @@
+---
+layout: default
+redirect_from:
+  - /arsiv/
+  - /ara/
+  - /page/2/
+  - /page/3/
+  - /page/4/
+  - /page/5/
+  - /page/6/
+  - /page/7/
+  - /page/8/
+  - /page/9/
+  - /page/10/
+  - /page/11/
+  - /page/12/
+  - /page/13/
+  - /page/14/
+  - /page/15/
+  - /page/16/
+  - /page/17/
+  - /page/18/
+  - /page/19/
+  - /page/20/
+---
+<div class="home">
+{%- assign year = "" %}
+{%- for post in site.posts %}
+  {%- assign y = post.date | date: "%Y" %}
+  {%- if y != year %}
+    {%- unless forloop.first %}</ul>{% endunless %}
+  <h2 class="year" id="{{ y }}">{{ y }}</h2>
+  <ul class="post-list">
+    {%- assign year = y %}
+  {%- endif %}
+    {%- assign comments = site.data.comments[post.slug] %}
+    <li>
+      <a class="post-thumb{% unless post.image %} no-image{% endunless %}" href="{{ post.url }}" aria-hidden="true" tabindex="-1">
+        {%- if post.image %}<img src="{{ post.image }}" alt="" loading="lazy" decoding="async">{% endif %}
+        <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{% include tarih.html date=post.date %}</time>
+      </a>
+      <div class="post-summary">
+        <a class="post-link" href="{{ post.url }}">{{ post.title }}</a>
+        <p class="post-info">
+          {%- for c in post.categories %}{{ site.data.categories[c] | default: c }}{% unless forloop.last %}, {% endunless %}{% endfor %}
+          {%- if comments %}<span class="comment-count">{{ comments.size }} yorum</span>{% endif -%}
+        </p>
+      </div>
+    </li>
+  {%- if forloop.last %}
+  </ul>
+  {%- endif %}
+{%- endfor %}
+</div>
+
+<script>
+  // Tint each post's title panel with the average color of the visible (center
+  // square) part of its picture; the opacity is in style.css.
+  (function () {
+    var N = 24, canvas = document.createElement('canvas');
+    canvas.width = canvas.height = N;
+    var ctx = canvas.getContext('2d', { willReadFrequently: true });
+
+    function tint(img) {
+      try {
+        var w = img.naturalWidth, h = img.naturalHeight, s = Math.min(w, h);
+        if (!s) return;
+        ctx.clearRect(0, 0, N, N);
+        ctx.drawImage(img, (w - s) / 2, (h - s) / 2, s, s, 0, 0, N, N);
+        var d = ctx.getImageData(0, 0, N, N).data, r = 0, g = 0, b = 0, n = 0;
+        for (var i = 0; i < d.length; i += 4) {
+          if (d[i + 3] < 128) continue;
+          r += d[i]; g += d[i + 1]; b += d[i + 2]; n++;
+        }
+        if (n) img.closest('li').style.setProperty('--tint',
+          Math.round(r / n) + ', ' + Math.round(g / n) + ', ' + Math.round(b / n));
+      } catch (e) { /* a picture the canvas may not read */ }
+    }
+
+    document.querySelectorAll('.post-thumb img').forEach(function (img) {
+      if (img.complete) tint(img);
+      else img.addEventListener('load', function () { tint(img); });
+    });
+  })();
+</script>

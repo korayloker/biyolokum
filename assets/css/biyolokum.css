@@ -1,0 +1,305 @@
+/*
+ * Biyolokum: the colors, typefaces and decorations of the blog's old WordPress
+ * theme ("Almost Spring" by Becca Wei) on a responsive layout.
+ */
+
+:root {
+  --green: #9BBB38;
+  --green-dark: #80904F;
+  --green-text: #5E7A12;   /* green that is readable on white */
+  --orange: #E58712;
+  --orange-dark: #B96F17;
+  --cream: #FAFAF0;
+  --cream-line: #E8E7D0;
+  --footer: #E8E8CE;
+  --text: #333;
+  --muted: #8A8A80;
+  --sans: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Verdana, system-ui, sans-serif;
+  --gap: 2rem;
+}
+
+/* ---------------------------------------------------------------- basics */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #EBCFAE url(../images/bgrpt.png) repeat;
+  color: var(--text);
+  font: 16px/1.65 var(--sans);
+}
+
+a { color: var(--orange); text-decoration: none; }
+a:visited { color: var(--orange-dark); }
+a:hover, a:active { color: var(--green); }
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 1.6em 0 .6em;
+  color: var(--green);
+  line-height: 1.3;
+}
+
+img { max-width: 100%; height: auto; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+
+/* --------------------------------------------------------------- layout */
+
+/* the banner sits on the page's own paper tile and fades into it past the
+   logo, so wide screens see one continuous background */
+.site-header {
+  position: relative;
+  height: clamp(110px, 18vw, 230px);
+}
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  aspect-ratio: 1920 / 283;
+  background: url(../images/bheader.jpg) no-repeat left center / 100% 100%;
+  -webkit-mask-image: linear-gradient(to right, #000 55%, transparent 95%);
+  mask-image: linear-gradient(to right, #000 55%, transparent 95%);
+  pointer-events: none;
+}
+.site-header a { position: relative; display: block; height: 100%; max-width: 1000px; }
+
+#wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 15rem;
+  gap: var(--gap);
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 1.5rem var(--gap) 3rem;
+  background: #FFF;
+  border: 1px solid var(--green);
+  border-bottom: 0;
+}
+
+#footer {
+  max-width: 68rem;
+  margin: 0 auto 2rem;
+  padding: 1rem var(--gap) 1.5rem;
+  background: var(--footer);
+  border-top: 10px solid var(--green);
+  font-size: .85rem;
+  text-align: right;
+}
+#footer p { margin: 0; }
+
+@media (max-width: 52rem) {
+  :root { --gap: 1.1rem; }
+  #wrapper { grid-template-columns: minmax(0, 1fr); border-left: 0; border-right: 0; }
+  #footer { margin-bottom: 0; }
+}
+
+/* ---------------------------------------------------------------- posts */
+
+.post { max-width: 46rem; }
+
+/* the old theme's green title tab with a rounded corner */
+.posttitle {
+  margin: .5rem 0 0;
+  font-size: 1.45rem;
+}
+.posttitle span {
+  display: inline-block;
+  padding: .3rem .9rem .35rem .75rem;
+  background: var(--green);
+  border-top-right-radius: .7rem;
+  color: #FFF;
+}
+
+/* ... and the green line under it that fades out */
+.postmeta {
+  margin: 0 0 1.8rem;
+  padding-top: .45rem;
+  background: linear-gradient(to right, var(--green), var(--green) 2rem, #FFF 26rem) top left / 100% 1px no-repeat;
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.postentry { overflow-wrap: break-word; }
+.postentry p { margin: 0 0 1.1em; }
+.postentry ul, .postentry ol { padding-left: 1.6em; }
+.postentry li { margin: .25em 0; }
+
+/* pictures sit in the middle of the column, as most of them always did */
+.postentry p:has(> img),
+.postentry p:has(> a > img) { text-align: center; }
+.postentry p img { vertical-align: middle; }
+.postentry .alignleft  { float: left;  margin: .3em 1.2em .8em 0; }
+.postentry .alignright { float: right; margin: .3em 0 .8em 1.2em; }
+.postentry::after { content: ""; display: table; clear: both; }
+
+/* pictures and videos whose original host is gone */
+.missing { opacity: .35; }
+p.missing, em.missing { color: var(--muted); }
+
+.postentry .caption { color: var(--muted); font-size: .85rem; line-height: 1.4; }
+.postentry .caption img { margin-bottom: .3em; }
+.postentry .center { text-align: center; }
+.postentry .green { color: var(--green-text); }
+
+.postentry .video { width: 100%; aspect-ratio: 16 / 9; margin: 0 0 1.1em; }
+.postentry .video iframe { width: 100%; height: 100%; border: 0; }
+.postentry iframe { max-width: 100%; }
+
+blockquote {
+  margin: 1.2em 0;
+  padding: .2em 1.2em;
+  background: #FEFEFE;
+  border: 1px solid var(--cream-line);
+  border-left: 4px solid var(--cream-line);
+  font-size: .95em;
+}
+
+table { border-collapse: collapse; max-width: 100%; }
+td, th { padding: .3em .6em; vertical-align: top; }
+
+/* previous / next post */
+.post-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 46rem;
+  margin: 2.5rem 0 0;
+  padding: 1rem 0;
+  border-top: 1px solid var(--cream-line);
+  border-bottom: 1px solid var(--cream-line);
+  font-size: .9rem;
+}
+.post-nav a { display: block; max-width: 48%; }
+.post-nav .next { margin-left: auto; text-align: right; }
+.post-nav span { display: block; color: var(--muted); font-size: .8rem; }
+
+/* ------------------------------------------------------------- comments */
+
+#comments { max-width: 46rem; }
+#comments h2 { font-size: 1.2rem; margin-top: 2.5rem; }
+
+.commentlist {
+  margin: 1em 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--cream-line);
+}
+.commentlist li {
+  padding: .8rem 1.2rem .2rem;
+  border-top: 1px solid var(--cream-line);
+  font-size: .95rem;
+}
+.commentlist li:nth-child(odd) { background: var(--cream); }
+.commentlist li.byauthor { border-left: 4px solid var(--green); }
+.commenttitle { margin: 0; color: var(--green); font-weight: bold; }
+.commentmeta { margin: 0 0 .6em; font-size: .8rem; }
+.commentmeta a { color: var(--muted); }
+.commentbody p { margin: 0 0 .8em; }
+.commentbody { overflow-wrap: anywhere; }
+.commentsnote { color: var(--muted); font-size: .8rem; }
+
+/* -------------------------------------------------------------- sidebar */
+
+#sidebar { padding-top: .5rem; font-size: .88rem; }
+#sidebar .widget { margin-bottom: 1.6rem; }
+#sidebar h2 {
+  margin: 0 0 .5rem;
+  font-size: 1rem;
+}
+#sidebar h2::after { content: url(../images/arrow.gif); margin-left: 6px; }
+#sidebar p { margin: 0; }
+#sidebar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--cream);
+  border-top: 1px solid var(--cream-line);
+}
+#sidebar li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--cream-line);
+}
+#sidebar li a { flex: 1; padding: .2em .6em; }
+#sidebar li a:hover { background: #FFF; }
+#sidebar .count { padding: .2em .6em; color: var(--muted); }
+
+/* ----------------------------------------------------- list of all posts */
+
+.home .year {
+  margin: 2rem 0 .8rem;
+  padding-bottom: .2rem;
+  border-bottom: 1px solid var(--cream-line);
+  font-size: 1.5rem;
+}
+.home .year:first-child { margin-top: .5rem; }
+
+.post-list { margin: 0; padding: 0; list-style: none; }
+.post-list > li {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  margin-bottom: 1rem;
+  /* average color of the picture (--tint, set by a script in index.html);
+     until it is known, a light green */
+  background-color: rgba(var(--tint, 155, 187, 56), 0.15);
+  transition: background-color .4s ease;
+}
+
+.post-thumb {
+  position: relative;
+  flex: 0 0 10rem;
+  width: 10rem;
+  height: 10rem;
+  overflow: hidden;
+  background: var(--cream-line);
+}
+/* posts without a picture: the kingfisher from the left end of the banner,
+   on a panel in the banner's paper color */
+.post-thumb.no-image {
+  background: #EBC9A6 url(../images/bheader.jpg) no-repeat left top / auto 128.6%;  /* 283px banner -> its first 220px */
+}
+.post-list > li:has(.no-image) { background-color: rgba(234, 201, 166, .35); }
+.post-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.post-date {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: .25rem .6rem;
+  background: rgba(0, 0, 0, .55);
+  color: #FFF;
+  font-size: .78rem;
+}
+
+.post-summary { padding: .5rem 1rem .5rem 0; min-width: 0; }
+.post-link { font-size: 1.15rem; line-height: 1.35; }
+.post-info { margin: .35rem 0 0; color: var(--muted); font-size: .8rem; }
+.post-info .comment-count::before { content: " · "; }
+
+@media (max-width: 34rem) {
+  .post-thumb { flex-basis: 6.5rem; width: 6.5rem; height: 6.5rem; }
+  .post-link { font-size: 1rem; }
+  .post-date { font-size: .7rem; padding: .2rem .4rem; }
+}
+
+/* ----------------------------------------------------- categories page */
+
+.categories h2 { font-size: 1.2rem; }
+.categories h2 .count { color: var(--muted); font-size: .85rem; font-weight: normal; }
+.title-list { padding: 0; list-style: none; }
+.title-list li { margin: .2em 0; }
+.title-list time {
+  display: inline-block;
+  min-width: 8.5rem;
+  color: var(--muted);
+  font-size: .85rem;
+}

@@ -1,0 +1,21 @@
+{%- comment -%} The post's comments, from _data/comments/<post slug>.yml {%- endcomment -%}
+{%- assign comments = site.data.comments[page.slug] -%}
+{%- if comments %}
+<section id="comments">
+  <h2>{{ comments.size }} Yorum</h2>
+  <ol class="commentlist">
+  {%- for c in comments %}
+    {%- assign who = c.author | downcase %}
+    <li id="comment-{{ c.id }}"{% if who == "biyolokum" %} class="byauthor"{% endif %}>
+      <p class="commenttitle">
+        {%- if c.url %}<a href="{{ c.url }}" rel="external nofollow ugc">{{ c.author | escape }}</a>
+        {%- else %}{{ c.author | escape }}{% endif -%}
+      </p>
+      <p class="commentmeta"><a href="#comment-{{ c.id }}">{% include tarih.html date=c.date %}, {{ c.date | date: "%H:%M" }}</a></p>
+      <div class="commentbody">{{ c.body | markdownify }}</div>
+    </li>
+  {%- endfor %}
+  </ol>
+  <p class="commentsnote">Yorumlar kapalıdır.</p>
+</section>
+{%- endif %}

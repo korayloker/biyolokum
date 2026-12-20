@@ -1,0 +1,25 @@
+<aside id="sidebar">
+  <section class="widget">
+    <h2>Düygü</h2>
+    <p><a href="/duygu-the-biyolokum-kimdir/">Ailenizin adı gibi düygülü, lokum gibi biyolokumu. Daktır Düygü.</a></p>
+  </section>
+  <section class="widget">
+    <h2>Türkçe Bilim blogları ve web siteleri listesi</h2>
+    <p><a href="/turkce-bilim-bloglari-ve-web-siteleri-listesi/">Listeye ulaşmak için buraya tıklayın.</a></p>
+  </section>
+  <section class="widget">
+    <h2>Kategoriler</h2>
+    <ul>
+    {%- for c in site.data.categories %}
+      {%- assign key = c[0] %}
+      {%- assign posts = site.categories[key] %}
+      {%- if posts %}
+      <li><a href="/kategoriler/#{{ c[0] }}">{{ c[1] }}</a> <span class="count">{{ posts.size }}</span></li>
+      {%- endif %}
+    {%- endfor %}
+    </ul>
+  </section>
+  <section class="widget">
+    <p><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/3.0/">Creative Commons BY-NC-SA 3.0</a></p>
+  </section>
+</aside>

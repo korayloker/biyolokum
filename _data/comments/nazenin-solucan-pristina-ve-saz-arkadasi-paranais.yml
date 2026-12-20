@@ -1,0 +1,107 @@
+- id: 18530
+  author: Melikeadlıkişi
+  date: 2011-10-07 14:58:00
+  body: |
+    Canım Düygüm,
+    Aylardır her gün bakıp gazpaçoyla karşılaşma (gazpaçodan maalesef tiskinme) sonrası yeni yazı buldum ya… Yivrenç (!) solucan bile senin anlatışınla evde beslenesi bi heyvan sevimliliğine geldi. Çok özlemişim seni. Arayı bu kadar uzatma e mi yavrum :)
+- id: 18549
+  author: sade biyolog
+  date: 2011-10-08 05:16:00
+  body: |
+    Demişşin ya “ortam koşulları uygunsa eşeysiz üremeyi tercih edip bölünüyorlar; koşullar kötüye gittiğinde, yani yemek bulmak ciddi anlamda zorlaştığında eşeyli üremeye başlıyorlar” diye, bence açıklaması bu cümlenin içinde. Ortam müsaitken arkadaşın mevcut özellikleri yeni nesillerde değişmese de olur. Çünkü o özellikler o ortama uyum sağlamışlardır. Şartlar zorlaşınca, elemanın mevcut özellikleri o şartlara uyumda zorlanıyor madem, yavrucaklarının kendisinden farklı (mümkünse daha gelişmiş) özelliklere sahip olmasını istemesi ve bunun için bir eşey arayışına girmesi ise son derece doğal. Anahtar kelime mayoz bölünme ve crossing over. Velhasıl her şey ortama uyum sağlamayı garantilemek için.
+- id: 18561
+  author: meren
+  url: http://meren.org
+  date: 2011-10-08 16:14:00
+  body: |
+    Alexa’nın MBL’deki konuşması esnasında bu arkadaki arkadaşın ölümsüz olduğunu fark ettim. süper bir hadise. rejenerasyon alanında kullanılan model organizmaların çok ciddi bir kısmının genomlarının sekans edilmemiş olması, phylogenetic kıyasların hala 18S rRNA gene ile yapılıyor olması ise acayip şaşırttı beni :) Yani sen söylüyordun da, ben sadece bu kurtçuklarla filan sınırlı sanıyordum.
+
+    Bugün itibarı ile “sırf genomik bilgiden yola çıkarak bir canlının rejeneratif kapasitesine dair herhangi bir tahmin ortaya atılabilir mi?” diye soran birisine rejenerasyon dünyasının verecek bir yanıtı yok. Bence illumina/454′un artık iyice ucuzladığı bu dönemde bu işe girdiğin için çok şanslısın :) gelsin transcriptomlar, gitsin birbirine yakın türlerin rejenere olanları ile olmayanlarının genomlarını dövüştürmeler. süper.
+- id: 18591
+  author: kerem
+  date: 2011-10-09 15:08:00
+  body: |
+    :) teşekkürler devamını da bekliyorum … bu arada yeni yerinde başarı ve huzur dilerim duygu…
+- id: 18592
+  author: Betul
+  date: 2011-10-09 16:41:00
+  body: |
+    Aa yeni konun cok guzelmis. Bu Wnt geni ile mi alakali rejenerasyonun homolog-spesifik olmasi (fotoda expresyonunu gostermissiniz de ordan gordum)? Yada hangi gen oldugu biliniyo mu? Eger biliniyosa pristina ile kuzeninin Wts gen atasini ancestral reconstruction yontemi ile bulalim biz sana meselag :) Enteresan olabilir bi bakmak…
+- id: 18627
+  author: Biyolokum
+  url: http://www.biyolokum.com
+  date: 2011-10-10 12:34:00
+  body: |
+    Melike Ablacım, valla işler güçler, kimseyi Gazpaço’dan tiksindirmek istemezdim ama işte böyle süründürüyorum blogu. :)
+
+    Sade biyolog çok doğru demişsin. Gayet mantıklı geliyor kulağa.
+
+    Meren, di mi :) Çok heyecanlı zamanlar.
+
+    Kerem, teşekkür ederim.
+
+    Betül, sana da teşekkür ederim. Wnt sinyal patikası başka organizmalarda rejenerasyonda baya bir görev alıyor, biz de haliyle bizimkilerde bakıyoruz, ama bu benim öncelikli projem değil, ucundan tuttuğum ve Ed’e yardımcı olduğum bir proje. Rejenerasyona etki eden tek bir ”silver bullet” yok gibi görünüyor, bir sürü gen var. Biz (ve başkaları) onları bulmaya çalışıyoruz. Pristina ve kuzeni arasındaki farkları bulduğumuz zaman ancestral reconstruction’ı nasıl kullanabiliriz, merak ettim bak şimdi, azcık açsana. Biz bunların evrimsel bilgileri hakkında ne kadar bilgiye sahip olmalıyız? Daha ilkel solucanlarla filan karşılaştırılabilir mi ki?
+- id: 18632
+  author: Betul
+  date: 2011-10-10 13:59:00
+  body: |
+    Evrimsel olarak yakin ama molekuler seviyede farkliliklar gosteren organizmalarin gen homologlari arasindaki farkliliklarini anlamak icin (ve gecmislerini de ogrenmek icin tabi) ancestral sequence reconstruction (ASR) baya faydali. Teknigi ne kadar biliyosun bilmiyorum, o yuzden hic bilmiyomussun gibi varsayiyorum: Diyelim pristina’daki sinyal metabolizmasinda etkin rol oynayan X geni var. Ayni sinyal metabolizmasi pristinanin kuzeni (PK)’de de var olmasina ragmen PK’de X geni yok, ayni gorevi yapan bir Y geni var. Evrimsel olarak (tabi yatay gen transferi olmamis olsun) X geni ile Y geninin homolog olma ihtimali cok yuksek. Diyelim elinde fenotipik veriler de var, o zaman bu X ve Y geninin evrimsel atasini ASR ile olusturabiliyosun. O da soyle oluyo, bu X geninin sekansini mumkun oldugu kadar cok turden elde ediyosun ve once bi soyolus agacini olusturuyosun (ne kadar ilkel sekans, o kadar guvenilebilir agac, outgroup olusturuyo onlar cunku), ASR da tamamen maximum likelihood uzerinden ilerleyen bir algoritma olarak atayi sana predict ediyor (en basitinden boyle, esasli bi analizle 3-4 haftada X ile Y’nin ortak atasini yedi ceddine kadar olusturabilirsin..) Biz oyle 3-4 milyar yila kadar gidiyoruz ribozom genleri ile ilgilendigimiz icin (onlar en antik genler, LUCA’da var felan diye)… Cok karisik anlatmadim isallah ve soruna cevap verebildim. Ben de soyle dusunmustum, hani tabi her zaman Pristina’daki X geni PK’dekindeki Y ile degistirilip fenotip de de paralel bi degisiklik oluyo mu diye gozlenebilir amaaaag, daha cool olabilen (belki daha promiscuous olabilir mesela, atalar azcik oyle oynak oluyor) X ile Y’nin atasi XY create edip 1) sekans analizi yapilabilir, burdan bi paper cikar gayet hele ki de evrimsel olarak molekuler duzeyde incelenmediyse bu turler 2) ayni klonlama X’in ve Y’nin XY ile yer degistirilmesi suretiyle yapilip fenotip degisiyo mu bakilabilir diye dusundumdu…. Tabi hic bu sistemde calismadim bakteriymislercesine salliyorum bol kepceden :)
+- id: 18637
+  author: Biyolokum
+  url: http://www.biyolokum.com
+  date: 2011-10-10 17:48:00
+  body: |
+    Betül gayet güzel anladım ve heyecan yaptım, ben de aslında bu konuda yeni olduğum için yapılabilitesi nedir kestiremiyorum şimdi ama az daha açalım şu konuyu :)
+
+    Merak ettiğim bikaç nokta var:
+
+    1) Pristina ile Kuzeni birbirlerine ne kadar yakın olmalılar, belli bir uzaklıktan sonra bu işi yapmak zorlaşıyordur diye tahmin ediyorum, yanılıyor muyum?
+
+    2) XY atasının sekansını bu şekilde reconstruct ettiğimiz zaman onun fonksiyonuna dair ne kadar spekülasyon yapabiliriz?
+
+    3) Elimizde farkı solucan türlerinden sekanslar var (ilgilendiğimiz diğer bir gen için) ve dahasını da PCR eyleme çalışmalarımız devam ediyor, ama kaç tane filan lazım en az :)
+- id: 18729
+  author: Betul
+  date: 2011-10-12 00:20:00
+  body: |
+    :)
+
+    1) Ayni tur icinde olduklari icin kuzen olmalari gayet yeter ve kafi bence. Uzaklik aslinda cok da muhim degil soyolus analizi ile uzakliklari yakin kilabiliyoruz gayet :) (aslinda bazen uzaklik daha iyi bile olabiliyor, duruma gore)
+
+    2) Simdi atasini sekans olarak reconstruct ettikten sonra once bi conserved region’lar, hizli mutate eden kisimlara falan bakilabilir. (hizli mutate eden yerler functionally conserved olmayan, pek bi halta yaramayan kisimlar, conserved sekanslar fonksiyon icin onemli oluyor vs.. bir ise yariyom ki doga bu diziden / motiften kurtulmamis hesabi) bu bir, ikincisi de sentetik olarak bunlari sentezleyebiliyosun simdi nucleotid basina 1 dolar (gen sentezinde damping!) eheh, yani bildigin geni plazmide bagli sekilde kapina postaliyorlar, oradan sonra in vitro analiz de yaparsin, istersin pristinanin kromozuma da sokarsin, keyfine gore takilmaca.
+
+    3) Hmm.. ben 20-25 turden sekansla olusturmustum bi protein icin soyolus analizi bi seferinde. Once bi evrimsel agacini cikartmaniz lazim (bunu her halukarda yaparsiniz zaten diye tahmin ediyorum) Ondan sonra “hayirlisi olsun” mantigi ile ilerliyoruz :) hehe (ne kadar divergence o kadar iyi) agac icin mr bayes programi kullaniliyo bu arada, oraya da binaleyh geliriz :)
+- id: 18747
+  author: bora
+  url: http://sandaletliseyahat.blogspot.com/
+  date: 2011-10-12 10:59:00
+  body: |
+    Hoşgeldin geri:)
+- id: 18759
+  author: Uygar
+  url: http://uygar.us
+  date: 2011-10-12 13:07:00
+  body: |
+    Ben şimdiden özledim Pristina’ları :)
+
+    Bir kaç tanesini kesmiştim ama olsun, hem kesiyorsun kesiyorsun ölmüyor ki :)
+- id: 19055
+  author: Biyolokum
+  url: http://www.biyolokum.com
+  date: 2011-10-18 10:14:00
+  body: |
+    Betül, ancak cevap yazabiliyorum, gecikme için çoook pardon. Hemen cevaplara geçiyorum :)
+
+    1) Aynı tür değiller malesef. Birbirlerine benziyorlar ama aynı ”cins”ten bile değiller. Ama galiba çok da sorun değil gibi bu durum.
+
+    2) Bu analiz şahane işte, bunu yapsak süper olur. Bu arada elimizde yakın sayılabilecek başka türler de var.
+
+    3) Mr. Bayes ile oluşturulmuş nefiz bir soyağacımız mevcuttur özellikle ilgilendiğimiz gen için. :) Diğerleri için de yaparız, hiç problem değil.
+
+    4) Biz bi telefonlaşalım bu konuda, yazarak zor oluyor. Okurları bilahare haberdar ederiz bir gelişme olursa.
+- id: 19056
+  author: Biyolokum
+  url: http://www.biyolokum.com
+  date: 2011-10-18 10:17:00
+  body: |
+    Yalnız bir ekleme yapayım, oluşturduğumuz ağaçtaki türlerin hepsi solucan değil işte, o noktada problem çıkabilir mi acep diye düşünüyorum. Yani bunlar bakteriler gibi gani gani olmadıklarından, birbirine yakın akraba taş çatlasa 5-10 tür için sekans bulabiliriz sanıyorum.
